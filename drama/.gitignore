@@ -1,0 +1,12 @@
+# Exported video outputs & temp renders
+*.webm
+*.mp4
+*.mov
+*.mkv
+exports/
+tmp/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini

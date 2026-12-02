@@ -1,0 +1,52 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/.DS_Store": true,
+			"**/Thumbs.db": true
+		},
+		"markdown.preview.breaks": true,
+		"markdown.preview.linkify": true,
+		"files.associations": {
+			"*.md": "markdown",
+			"*.srt": "plaintext"
+		},
+		"files.defaultLanguage": "markdown",
+		"editor.wordWrap": "on",
+		"editor.quickSuggestions": {
+			"comments": "off",
+			"strings": "off",
+			"other": "off"
+		},
+		"peacock.color": "#7b2d42",
+		"workbench.colorCustomizations": {
+			"activityBar.activeBackground": "#7b2d42",
+			"activityBar.background": "#7b2d42",
+			"activityBar.foreground": "#f4ecee",
+			"activityBar.inactiveForeground": "#f4ecee99",
+			"activityBarBadge.background": "#c9974c",
+			"activityBarBadge.foreground": "#111111",
+			"commandCenter.border": "#f4ecee99",
+			"sash.hoverBorder": "#7b2d42",
+			"statusBar.background": "#5e2031",
+			"statusBar.foreground": "#f4ecee",
+			"statusBarItem.hoverBackground": "#7b2d42",
+			"statusBarItem.remoteBackground": "#5e2031",
+			"statusBarItem.remoteForeground": "#f4ecee",
+			"titleBar.activeBackground": "#5e2031",
+			"titleBar.activeForeground": "#f4ecee",
+			"titleBar.inactiveBackground": "#5e203199",
+			"titleBar.inactiveForeground": "#f4ecee99"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"yzhang.markdown-all-in-one"
+		]
+	}
+}

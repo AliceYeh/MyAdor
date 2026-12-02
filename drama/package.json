@@ -1,0 +1,12 @@
+{
+  "name": "snowy-reunion-drama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《雪夜重逢，冷血將軍只對她低頭》YouTube 9:16 AI 都市甜寵短劇專案",
+  "type": "module",
+  "scripts": {
+    "vo": "powershell -ExecutionPolicy Bypass -File ./scripts/gen_vo.ps1",
+    "build-player": "node ./scripts/build_player.mjs",
+    "rebuild": "npm run vo && npm run build-player"
+  }
+}
